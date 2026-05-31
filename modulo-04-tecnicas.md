@@ -1,4 +1,4 @@
-# Módulo 5 — Técnicas de Teste Caixa Preta
+# Módulo 4 — Técnicas de Teste Caixa Preta
 
 ## 1. Particionamento de Equivalência
 
