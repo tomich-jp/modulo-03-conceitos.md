@@ -1,4 +1,4 @@
-# Bug Report — Módulo 4
+# Bug Report — Módulo 3
 
 ## [CRÍTICO] Sistema trava ao inserir senha com mais de 20 caracteres
 
